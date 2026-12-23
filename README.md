@@ -12,6 +12,8 @@ Every release is on the [Releases page](https://github.com/shaulk80/StreamDraft/
 
 ### Firefox (primary)
 
+**Android is not supported.** The `.xpi` can be installed in Firefox for Android and videos are listed, but downloading them fails with "The browser could not start the download." Use StreamDraft on a desktop computer.
+
 1. Open the Releases page in Firefox and click `streamdraft-<version>-firefox.xpi`.
 2. Firefox asks to add the extension and lists its permissions. Choose **Add**.
 3. If Firefox saves the file instead of asking, open `about:addons`, click the gear, choose **Install Add-on From File...** and pick the downloaded `.xpi`.

@@ -1,6 +1,6 @@
 # StreamDraft: status
 
-Updated: 2026-11-20. Keep this file under 3 KB. History belongs in git, pull requests and the Releases page, not here.
+Updated: 2026-12-23. Keep this file under 3 KB. History belongs in git, pull requests and the Releases page, not here.
 
 ## Now
 
@@ -17,6 +17,7 @@ Hand-test results per milestone: `docs/manual/`. Closed milestones: `docs/plan.m
 ## Open
 
 - Issues: #21 (the page's `Referer` is not sent), #45 (Firefox low-disk smoke check). The flaky Firefox smoke checks (#31, #34) are closed by the M6 close-out pull request: CI stayed green on every `main` run since the fix (PR #38).
+- Firefox for Android is not supported (README): the signed `.xpi` installs and videos are listed, but downloads fail (`docs/manual/m6.md`, 2026-12-23). The owner is weighing whether support is worth the effort; no issue filed.
 - Mid-roll ads and real DRM pages with the player capture: not tried, to be learned from real use.
 - Gaps of M1 and M2 (no overlay in iframes or fullscreen, no button for `blob:` addresses, the extension asks for all-sites access): `docs/manual-testing.md`, section 5.
 - Chrome 137 and later ignore `--load-extension`; the Chrome smoke test uses `Extensions.loadUnpacked`. The right-click menu cannot be operated in headless Chrome and is checked in Firefox only.
